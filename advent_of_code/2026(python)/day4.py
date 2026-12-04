@@ -29,3 +29,7 @@ def solve_day4_part1(input_):
         res += distance
 
     return res
+
+def solve_day4_part2(input_):
+    input_ = ["".join(x for x in input_)]
+    return solve_day4_part1(input_)
